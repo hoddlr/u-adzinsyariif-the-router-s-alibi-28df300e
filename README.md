@@ -1,10 +1,10 @@
 # The Router's Alibi
 
-[![Competition](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/competitions/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![Rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bundle/72e0f1779354f88ea2157d85bb8e3948121fe5a9/rank.svg)](https://make.fun/competitions/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bundle/72e0f1779354f88ea2157d85bb8e3948121fe5a9/reward.svg)](https://make.fun/competitions/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![Competition](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![Rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bundle/72e0f1779354f88ea2157d85bb8e3948121fe5a9/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
+[![Reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/bundle/72e0f1779354f88ea2157d85bb8e3948121fe5a9/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e)
 
-An entry for [The Router's Alibi](https://make.fun/competitions/u-adzinsyariif-the-router-s-alibi-28df300e) on make.fun: one funny line, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the wrong moment.
+An entry for [The Router's Alibi](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e) on make.fun: one funny line, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the wrong moment.
 
 ## Run
 
